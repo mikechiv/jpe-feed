@@ -4,7 +4,7 @@
 <title>Journal of Political Economy</title>
 <link>https://www.journals.uchicago.edu/journal/jpe</link>
 <description>JPE ahead-of-print articles and the latest published issue (via CrossRef)</description>
-<lastBuildDate>Tue, 08 Dec 2026 17:20:21 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 02:58:33 +0000</lastBuildDate>
 <item>
 <title>The Impact of Female Teachers on Female Students’ Lifetime Well-Being</title>
 <link>https://doi.org/10.1086/744712</link>
@@ -54,14 +54,6 @@
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Juanma Castro-Vincenzi, Benny Kleinman</description>
 </item>
 <item>
-<title>Noisy Global Value Chains</title>
-<link>https://doi.org/10.1086/744936</link>
-<guid isPermaLink="false">10.1086/744936</guid>
-<category>Ahead of Print</category>
-<pubDate>Fri, 13 Nov 2026 16:43:11 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Ha Bui, Zhen Huo, Andrei Levchenko, Nitya Pandalai-Nayar</description>
-</item>
-<item>
 <title>The Welfare Effects of Price Shocks and Household Relief Packages: Evidence from an Energy Crisis</title>
 <link>https://doi.org/10.1086/744933</link>
 <guid isPermaLink="false">10.1086/744933</guid>
@@ -70,12 +62,12 @@
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Peter Levell, Martin O'Connell, Kate Smith</description>
 </item>
 <item>
-<title>Two-Sided Search in International Markets</title>
-<link>https://doi.org/10.1086/744914</link>
-<guid isPermaLink="false">10.1086/744914</guid>
+<title>Noisy Global Value Chains</title>
+<link>https://doi.org/10.1086/744936</link>
+<guid isPermaLink="false">10.1086/744936</guid>
 <category>Ahead of Print</category>
-<pubDate>Wed, 11 Nov 2026 19:25:55 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Jonathan Eaton, David Jinkins, James Tybout, Daniel Yi Xu</description>
+<pubDate>Fri, 13 Nov 2026 16:43:11 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Ha Bui, Zhen Huo, Andrei Levchenko, Nitya Pandalai-Nayar</description>
 </item>
 <item>
 <title>Beliefs and the Incentive Effects of Preferential College Admissions: Evidence from an Experiment and a Structural Model</title>
@@ -84,6 +76,14 @@
 <category>Ahead of Print</category>
 <pubDate>Wed, 11 Nov 2026 19:25:55 +0000</pubDate>
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Michela Maria Tincani, Fabian Kosse, Enrico Miglino</description>
+</item>
+<item>
+<title>Two-Sided Search in International Markets</title>
+<link>https://doi.org/10.1086/744914</link>
+<guid isPermaLink="false">10.1086/744914</guid>
+<category>Ahead of Print</category>
+<pubDate>Wed, 11 Nov 2026 19:25:55 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Jonathan Eaton, David Jinkins, James Tybout, Daniel Yi Xu</description>
 </item>
 <item>
 <title>Implementing an Optimal Tax Plan with Short Term Debt</title>
@@ -166,14 +166,6 @@
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Eric Richert</description>
 </item>
 <item>
-<title>Rethinking Reference Dependence: Wage Dynamics and Optimal Taxi Labor Supply</title>
-<link>https://doi.org/10.1086/744012</link>
-<guid isPermaLink="false">10.1086/744012</guid>
-<category>Ahead of Print</category>
-<pubDate>Fri, 11 Sep 2026 17:31:03 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Nick Buchholz, Matthew Shum, Haiqing Xu</description>
-</item>
-<item>
 <title>Timing is Everything: Parental Professional Connections and Labor Market Entry</title>
 <link>https://doi.org/10.1086/744016</link>
 <guid isPermaLink="false">10.1086/744016</guid>
@@ -182,12 +174,12 @@
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Shmuel San</description>
 </item>
 <item>
-<title>Equilibrium in the Market for Public School Teachers: District Wage Strategies and Teacher Comparative Advantage</title>
-<link>https://doi.org/10.1086/744049</link>
-<guid isPermaLink="false">10.1086/744049</guid>
+<title>Rethinking Reference Dependence: Wage Dynamics and Optimal Taxi Labor Supply</title>
+<link>https://doi.org/10.1086/744012</link>
+<guid isPermaLink="false">10.1086/744012</guid>
 <category>Ahead of Print</category>
 <pubDate>Fri, 11 Sep 2026 17:31:03 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Barbara Biasi, Chao Fu, John Stromme</description>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Nick Buchholz, Matthew Shum, Haiqing Xu</description>
 </item>
 <item>
 <title>Behavioral Attenuation</title>
@@ -198,28 +190,12 @@
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Benjamin Enke, Thomas Graeber, Ryan Oprea, Jeffrey Yang</description>
 </item>
 <item>
-<title>Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates</title>
-<link>https://doi.org/10.1086/743901</link>
-<guid isPermaLink="false">10.1086/743901</guid>
+<title>Equilibrium in the Market for Public School Teachers: District Wage Strategies and Teacher Comparative Advantage</title>
+<link>https://doi.org/10.1086/744049</link>
+<guid isPermaLink="false">10.1086/744049</guid>
 <category>Ahead of Print</category>
-<pubDate>Mon, 31 Aug 2026 19:39:17 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Christian Hellwig, Nicolas Werquin</description>
-</item>
-<item>
-<title>Collusion through Common Leadership</title>
-<link>https://doi.org/10.1086/743900</link>
-<guid isPermaLink="false">10.1086/743900</guid>
-<category>Ahead of Print</category>
-<pubDate>Mon, 31 Aug 2026 19:39:17 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Alejandro Herrera-Caicedo, Jessica Jeffers, Elena Prager</description>
-</item>
-<item>
-<title>Who Values Democracy?</title>
-<link>https://doi.org/10.1086/743899</link>
-<guid isPermaLink="false">10.1086/743899</guid>
-<category>Ahead of Print</category>
-<pubDate>Mon, 31 Aug 2026 19:39:17 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Max Miller</description>
+<pubDate>Fri, 11 Sep 2026 17:31:03 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Barbara Biasi, Chao Fu, John Stromme</description>
 </item>
 <item>
 <title>The Macroeconomic Dynamics of Labor Market Polices</title>
@@ -246,12 +222,12 @@
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Christina McGranaghan, Kirby Nielsen, Ted O’Donoghue, Jason Somerville, Charles D. Sprenger</description>
 </item>
 <item>
-<title>Strategic Wishful Thinking: Implications for Forecasts</title>
-<link>https://doi.org/10.1086/743916</link>
-<guid isPermaLink="false">10.1086/743916</guid>
+<title>Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates</title>
+<link>https://doi.org/10.1086/743901</link>
+<guid isPermaLink="false">10.1086/743901</guid>
 <category>Ahead of Print</category>
 <pubDate>Mon, 31 Aug 2026 19:39:17 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Snehal Banerjee, Jesse Davis, Naveen Gondhi</description>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Christian Hellwig, Nicolas Werquin</description>
 </item>
 <item>
 <title>The Long-Run Economic Effects of Medical Innovation and the Role of Opportunities</title>
@@ -262,12 +238,52 @@
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Sonia Bhalotra, Damian Clarke, Atheendar Venkataramani</description>
 </item>
 <item>
+<title>Collusion through Common Leadership</title>
+<link>https://doi.org/10.1086/743900</link>
+<guid isPermaLink="false">10.1086/743900</guid>
+<category>Ahead of Print</category>
+<pubDate>Mon, 31 Aug 2026 19:39:17 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Alejandro Herrera-Caicedo, Jessica Jeffers, Elena Prager</description>
+</item>
+<item>
+<title>Who Values Democracy?</title>
+<link>https://doi.org/10.1086/743899</link>
+<guid isPermaLink="false">10.1086/743899</guid>
+<category>Ahead of Print</category>
+<pubDate>Mon, 31 Aug 2026 19:39:17 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Max Miller</description>
+</item>
+<item>
+<title>Strategic Wishful Thinking: Implications for Forecasts</title>
+<link>https://doi.org/10.1086/743916</link>
+<guid isPermaLink="false">10.1086/743916</guid>
+<category>Ahead of Print</category>
+<pubDate>Mon, 31 Aug 2026 19:39:17 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Snehal Banerjee, Jesse Davis, Naveen Gondhi</description>
+</item>
+<item>
 <title>The Economic Dynamics of City Structure: Evidence from Hiroshima’s Recovery</title>
 <link>https://doi.org/10.1086/743334</link>
 <guid isPermaLink="false">10.1086/743334</guid>
 <category>Ahead of Print</category>
 <pubDate>Fri, 31 Jul 2026 21:28:12 +0000</pubDate>
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Kohei Takeda, Atsushi Yamagishi</description>
+</item>
+<item>
+<title>Political Parties as Drivers of US Polarization: 1927–2018</title>
+<link>https://doi.org/10.1086/743333</link>
+<guid isPermaLink="false">10.1086/743333</guid>
+<category>Ahead of Print</category>
+<pubDate>Fri, 31 Jul 2026 21:28:12 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Nathan Canen, Chad Kendall, Francesco Trebbi</description>
+</item>
+<item>
+<title>How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis</title>
+<link>https://doi.org/10.1086/743329</link>
+<guid isPermaLink="false">10.1086/743329</guid>
+<category>Ahead of Print</category>
+<pubDate>Fri, 31 Jul 2026 21:28:12 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Thomas G. Wollmann</description>
 </item>
 <item>
 <title>Can Gifted Education Help Higher-Ability Boys from Disadvantaged Backgrounds?</title>
@@ -286,28 +302,12 @@
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Nicola Persico</description>
 </item>
 <item>
-<title>Political Parties as Drivers of US Polarization: 1927–2018</title>
-<link>https://doi.org/10.1086/743333</link>
-<guid isPermaLink="false">10.1086/743333</guid>
-<category>Ahead of Print</category>
-<pubDate>Fri, 31 Jul 2026 21:28:12 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Nathan Canen, Chad Kendall, Francesco Trebbi</description>
-</item>
-<item>
 <title>From Heterogeneous Firms to Heterogeneous Trade Elasticities: The Aggregate Implications of Firm Export Decisions</title>
 <link>https://doi.org/10.1086/743331</link>
 <guid isPermaLink="false">10.1086/743331</guid>
 <category>Ahead of Print</category>
 <pubDate>Fri, 31 Jul 2026 21:28:12 +0000</pubDate>
 <description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Rodrigo Adão, Costas Arkolakis, Sharat Ganapati</description>
-</item>
-<item>
-<title>How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis</title>
-<link>https://doi.org/10.1086/743329</link>
-<guid isPermaLink="false">10.1086/743329</guid>
-<category>Ahead of Print</category>
-<pubDate>Fri, 31 Jul 2026 21:28:12 +0000</pubDate>
-<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Thomas G. Wollmann</description>
 </item>
 <item>
 <title>The Demand for Mobility: Evidence from an Experiment with Uber Riders</title>
